@@ -1,0 +1,3 @@
+<tr class="border-b text-sm<%= striped ? " bg-slate-50" : "" %><%= first ? " font-semibold" : "" %><%= last ? " border-b-0" : "" %>" data-row="<%= number %>">
+    <%= yield %>
+</tr>

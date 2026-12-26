@@ -1,0 +1,4 @@
+[package]
+name = "real-app-bench"
+version = "0.1.0"
+soli_version = "3.10"
