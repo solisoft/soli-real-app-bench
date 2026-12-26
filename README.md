@@ -15,6 +15,7 @@ You need Soli 3.10 or later. SQLite works out of the box:
 
 ```bash
 cp .env.example .env
+echo "SOLI_SESSION_SECRET=$(openssl rand -hex 32)" >> .env
 soli db:migrate up
 soli db:seed
 APP_ENV=production soli serve . --port 8000 --workers 4
