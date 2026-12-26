@@ -1,0 +1,3 @@
+# GitHub has no Soli grammar: show .sl as Ruby and .slv as ERB.
+*.sl linguist-language=Ruby
+*.slv linguist-language=HTML+ERB
